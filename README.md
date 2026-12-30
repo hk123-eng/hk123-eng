@@ -18,6 +18,9 @@ FitLocal does workouts and interval timers. No account, no tracking. Your skippe
 **[A stock market, but for carbon](https://github.com/hk123-eng/carbon-credit-trading-platform)**<br>
 Buyers, sellers, wallets, the works. The money is fake, but the 47 tests are real. They passed on GitHub on the third try, and I count that as a win.
 
+**[A video editor that doesn't want your email](https://github.com/hk123-eng/Cutline)**<br>
+Cutline runs on your own computer. No account, no watermark, no uploads. Exporting takes a while, so bring a snack.
+
 ### Right now
 
 Poking at Indian websites to see which ones are ready for quantum computers. It's for college, but it turned out to be fun.
